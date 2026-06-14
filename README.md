@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center"> Hola👋 soy Johanan </h1>
 
-<!--
-**jpcofficial77/jpcofficial77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <a href="https://www.linkedin.com/in/johanan-narvaez-mendoza-8785a0414" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="jpcofficial77"/></a>
+  <a href = "mailto:jpcofficial77@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="@jpcofficial77"  /></a>
+</p>  
+<br>
+<h2>Sobre mi 😃</h2>
 
-Here are some ideas to get you started:
+<!--Presentación-->
+<p align="left">
+  🎓 INGENIERO EN DESARROLLO Y GESTIÓN DE SOFTWARE
+  
+  🎓 TÉCNICO SUPERIOR UNIVERSITARIO EN TI - ÁREA DESARROLLO DE SOFTWARE MULTIPLATAFORMA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  💻 Desarrollador full-stack e IA developer
+
+  🔍 Tester
+
+  💡 Diseñador UI/UX
+
+  📫 Contacto: **jpcofficial77@gmail.com**
+</p>
+<br>
+
+
